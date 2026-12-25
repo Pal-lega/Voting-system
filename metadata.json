@@ -1,0 +1,6 @@
+{
+  "name": "E-Voting System",
+  "description": "A secure, simple, and democratic e-voting platform with face recognition and real-time results.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["Face Recognition", "Real-time Voting", "Admin Dashboard"]
+}
